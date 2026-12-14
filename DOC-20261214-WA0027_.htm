@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>دسته‌بند ماهر | بازی ریاضی سوم دبستان</title>
+<meta name="claude:search" content="بازی ریاضی تعاملی برای کلاس سوم دبستان درباره دسته و اعضای دسته و مفهوم ضرب. بازیکن دسته‌ها را می‌شمارد، دسته می‌سازد و جمع تکراری را به ضرب تبدیل می‌کند. ظاهری رنگی و کودکانه دارد و ستاره و جان دارد.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap">
+<style>
+:root{--bg:#FFF4D6;--card:#FFFFFF;--ink:#1B2A49;--soft:#5B6785;--line:#E7DDBF;--main:#2EC4B6;--main-d:#1A9C90;--sun:#FFC93C;--bad:#FF6B6B;--good:#2EC4B6;--crate:#FFE9A8;--crate-b:#E0A92B;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121A2E;--card:#1C2744;--ink:#FFF4D6;--soft:#A9B4D0;--line:#33426B;--crate:#3A3A2A;--crate-b:#C99A26;--main-d:#2EC4B6}}
+:root[data-theme="dark"]{--bg:#121A2E;--card:#1C2744;--ink:#FFF4D6;--soft:#A9B4D0;--line:#33426B;--crate:#3A3A2A;--crate-b:#C99A26;--main-d:#2EC4B6}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Vazirmatn',Tahoma,sans-serif;min-height:100vh}
+#app{max-width:520px;margin:0 auto;padding:14px 14px 28px}
+.top{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.pill{background:var(--card);border:2px solid var(--line);border-radius:999px;padding:4px 12px;font-weight:700;font-size:15px;white-space:nowrap}
+.bar{flex:1;height:14px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sun),var(--main));border-radius:99px;transition:width .4s}
+.card{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:16px}
+h1{font-size:34px;font-weight:900;margin:6px 0 4px;line-height:1.3}
+h2{font-size:19px;font-weight:900;margin:0 0 6px;line-height:1.7}
+p{margin:0 0 10px;color:var(--soft);line-height:1.9}
+.hero{text-align:center;padding:26px 16px}
+.mascot{font-size:78px;line-height:1;display:inline-block;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-4deg)}}
+.btn{font:inherit;font-weight:900;font-size:18px;border:0;border-radius:16px;padding:12px 26px;background:var(--main);color:#fff;box-shadow:0 5px 0 var(--main-d);cursor:pointer;min-height:48px}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--main-d)}
+.btn.alt{background:var(--sun);color:#1B2A49;box-shadow:0 5px 0 #D9A41C}
+.lv{display:flex;gap:8px;justify-content:center;margin:14px 0}
+.lv span{background:var(--bg);border-radius:12px;padding:6px 10px;font-size:14px;font-weight:700}
+.stage{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:12px 0}
+.crate{background:var(--crate);border:3px dashed var(--crate-b);border-radius:16px;padding:8px;min-width:78px;min-height:70px;display:flex;flex-wrap:wrap;gap:2px;align-content:center;justify-content:center;max-width:150px;position:relative;font-size:24px;line-height:1.15}
+.crate.tap{cursor:pointer;min-width:92px;min-height:92px;user-select:none}
+.crate.tap small{position:absolute;top:-10px;left:-6px;background:var(--ink);color:var(--card);border-radius:99px;padding:0 8px;font-size:13px;font-weight:700}
+.crate b{font-size:30px;color:var(--crate-b);font-weight:900}
+.crate.pop{animation:pop .25s}
+@keyframes pop{50%{transform:scale(1.1)}}
+.tag{text-align:center;font-weight:900;font-size:22px;background:var(--bg);border-radius:14px;padding:6px;margin:6px 0}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.opt{font:inherit;font-weight:900;font-size:24px;background:var(--card);color:var(--ink);border:3px solid var(--line);border-radius:16px;padding:12px 4px;min-height:58px;cursor:pointer;box-shadow:0 4px 0 var(--line)}
+.opt:active{transform:translateY(3px);box-shadow:none}
+.opt.ok{background:var(--good);border-color:var(--main-d);color:#fff}
+.opt.no{background:var(--bad);border-color:#D94848;color:#fff;animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.fb{margin-top:12px;border-radius:16px;padding:10px 14px;font-weight:700;line-height:1.9;display:none}
+.fb.show{display:block}
+.fb.g{background:#D8F6F2;color:#0E6D63}.fb.b{background:#FFE0E0;color:#A12B2B}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fb.g{background:#12403B;color:#9CF0E6}:root:not([data-theme="light"]) .fb.b{background:#4A2024;color:#FFB3B3}}
+.row{display:flex;gap:10px;justify-content:center;margin-top:12px}
+.stars{font-size:54px;letter-spacing:6px;margin:6px 0}
+.stars span{display:inline-block;opacity:.25;filter:grayscale(1)}
+.stars span.on{opacity:1;filter:none;animation:pop .5s both}
+.in{font:inherit;font-size:18px;width:100%;padding:12px 14px;border:3px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);margin:6px 0}.in:focus{outline:none;border-color:var(--main)}.err{color:var(--bad);font-weight:700;min-height:26px;margin:0}table{width:100%;border-collapse:collapse;margin:6px 0 14px;font-size:15px}td{padding:7px 6px;border-bottom:1px solid var(--line)}tr.me{background:var(--crate);font-weight:900}
+.meta{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--soft);font-weight:700;margin-bottom:8px}
+.obj{text-align:right;background:var(--bg);border-radius:14px;padding:10px 14px;margin:12px 0;line-height:2;font-size:15px}
+#fx{position:fixed;left:0;right:0;top:0;height:100vh;pointer-events:none;overflow:hidden;z-index:50}
+.bl{position:absolute;top:-90px;width:46px;height:58px;border-radius:50% 50% 48% 48%;animation:fall linear forwards;box-shadow:inset -6px -8px 0 rgba(0,0,0,.14)}
+.bl:after{content:'';position:absolute;left:50%;bottom:-16px;width:2px;height:18px;background:var(--soft)}
+.rs{position:absolute;top:-40px;width:9px;height:26px;border-radius:3px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(118vh) rotate(var(--r,200deg))}}
+.gl{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-around;border-top:3px solid var(--soft);animation:gl 3s ease both}
+.gl i{width:0;height:0;border-left:13px solid transparent;border-right:13px solid transparent;border-top:28px solid #FFC93C}
+@keyframes gl{0%{transform:translateY(-60px)}14%,80%{transform:translateY(0)}100%{transform:translateY(-60px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#fx{display:none}}
+button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+var fa=function(n){return String(n).replace(/\d/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[d]})};
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var R=function(a,b){return a+Math.floor(Math.random()*(b-a+1))};
+var EM=['🍎','🍪','⭐','🐟','🌸','⚽','🍓','🚀','🐞','🍋'];
+var ORDER=['count','build','equation','members','count','equation','build','members','count','build'];
+var NM={count:'شمارش دسته‌ها',build:'ساختن دسته',equation:'جمع تکراری و ضرب',members:'پیدا کردن اعضای دسته'},N=ORDER.length,S={},PL={f:'',l:''},best=0,app=document.getElementById('app'),ac=null;
+try{best=+localStorage.getItem('dasteh-best')||0}catch(e){}
+function beep(f,d){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();var o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;g.gain.value=.08;o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+d)}catch(e){}}
+function ok(){beep(660,.12);setTimeout(function(){beep(880,.18)},120)}
+function no(){beep(200,.3)}
+
+function register(){var f=document.getElementById('fn').value.trim(),l=document.getElementById('ln').value.trim();if(!f||!l){document.getElementById('err').textContent='لطفاً نام و نام خانوادگی را وارد کن.';return}PL={f:f,l:l};start()}
+function start(){S={i:0,score:0,bonus:0,hearts:3,streak:0,right:0};next()}
+function home(){
+ app.innerHTML='<div class="card hero"><div class="mascot">🦊</div><h1>دسته‌بند ماهر</h1><p>ریاضی پایه سوم دبستان | درس ضرب و دسته</p>'+
+ '<p>روباه کوچولو میوه‌هایش را توی سبدها گذاشته. کمکش کن دسته‌ها را بشماری و حساب کنی جمعاً چند تا شده!</p>'+
+ '<div class="obj"><b>📘 هدف درس</b><br>دسته یعنی گروهی از چیزهای هم‌نوع، و عضو یعنی هر چیزی که داخل دسته است.<br>مثلاً ۳ دسته داریم و توی هر دسته ۴ عضو هست. جمعاً ۴ + ۴ + ۴ = ۱۲ می‌شود و آن را کوتاه‌تر این‌طور می‌نویسیم: ۳ × ۴ = ۱۲</div>'+
+ '<input class="in" id="fn" placeholder="نام" maxlength="20" autocomplete="off"><input class="in" id="ln" placeholder="نام خانوادگی" maxlength="30" autocomplete="off"><p class="err" id="err"></p>'+
+ '<p>۱۰ سؤال داری و ۳ جان ❤️❤️❤️</p>'+
+ '<button class="btn" id="go">شروع بازی</button></div>';
+ document.getElementById('go').onclick=register;
+}
+
+function mk(i){
+ var hi=i<4?4:6,G=R(2,hi),M=R(2,hi),t=ORDER[i],e=EM[R(0,EM.length-1)];
+ return {t:t,G:G,M:M,e:e,T:G*M};
+}
+function numOpts(c,G,M){
+ var s={};s[c]=1;var c2=[c+1,c-1,c+M,c-M,c+G,c-G,c+2,c-2],k=0;
+ for(var j=0;j<c2.length&&Object.keys(s).length<4;j++){if(c2[j]>0)s[c2[j]]=1}
+ while(Object.keys(s).length<4){s[c+5+k++]=1}
+ return Object.keys(s).map(Number).sort(function(){return Math.random()-.5});
+}
+function crates(q,full){
+ var h='<div class="stage">';
+ for(var g=0;g<q.G;g++)h+='<div class="crate">'+(full?new Array(q.M+1).join(q.e):'<b>؟</b>')+'</div>';
+ return h+'</div>';
+}
+function head(){
+ return '<div class="top"><span class="pill">⭐ '+fa(S.score)+'</span><div class="bar"><i style="width:'+(S.i/N*100)+'%"></i></div><span class="pill">'+new Array(S.hearts+1).join('❤️')+(S.hearts<3?'🤍'.repeat(3-S.hearts):'')+'</span></div>';
+}
+function next(){
+ if(S.i>=N||S.hearts<=0)return end();
+ var q=S.q=mk(S.i),h=head()+'<div class="card"><div class="meta"><span>سؤال '+fa(S.i+1)+' از '+fa(N)+'</span><span>مهارت: '+NM[q.t]+'</span></div>',opts,ans;
+ S.done=false;
+ if(q.t==='count'){
+  h+='<h2>🧺 '+fa(q.G)+' دسته '+fa(q.M)+' تایی داریم. جمعاً چند تا شده؟</h2>'+crates(q,true);
+  opts=numOpts(q.T,q.G,q.M);ans=q.T;
+ }else if(q.t==='equation'){
+  var a=[];for(var j=0;j<q.G;j++)a.push(fa(q.M));
+  h+='<h2>✖️ جمع تکراری را به ضرب تبدیل کن</h2>'+crates(q,true)+'<div class="tag" dir="rtl">'+a.join(' + ')+' = '+fa(q.T)+'</div><h2 style="text-align:center">کدام درست است؟</h2>';
+  var c=fa(q.G)+' × '+fa(q.M),s={};s[c]=1;
+  [fa(q.M)+' × '+fa(q.M),fa(q.G)+' × '+fa(q.G),fa(q.G+1)+' × '+fa(q.M),fa(q.G)+' × '+fa(q.M+1),fa(q.G+q.M)+' × '+fa(q.M)].forEach(function(x){if(Object.keys(s).length<4)s[x]=1});
+  opts=Object.keys(s).sort(function(){return Math.random()-.5});ans=c;
+ }else if(q.t==='members'){
+  h+='<h2>🔍 '+fa(q.G)+' دسته‌ی مساوی داریم و جمعاً '+fa(q.T)+' '+'تا شده. هر دسته چند عضو دارد؟</h2>'+crates(q,false);
+  opts=numOpts(q.M,q.G,q.M);ans=q.M;
+ }else{
+  S.cnt=[];for(var g=0;g<q.G;g++)S.cnt.push(0);
+  h+='<h2>✋ '+fa(q.G)+' دسته '+fa(q.M)+' تایی بساز</h2><p>روی هر سبد بزن تا یک عضو بهش اضافه شود. بعد از ۱۰ تا، سبد دوباره خالی می‌شود.</p><div class="stage" id="bs"></div><div class="row"><button class="btn alt" id="chk">بررسی</button></div>';
+ }
+ if(q.t!=='build'){
+  h+='<div class="opts">'+opts.map(function(o,j){return '<button class="opt" data-v="'+o+'">'+(typeof o==='number'?fa(o):o)+'</button>'}).join('')+'</div>';
+ }
+ h+='<div class="fb" id="fb"></div><div class="row" id="nx"></div></div>';
+ app.innerHTML=h;
+ if(q.t==='build'){drawB();document.getElementById('chk').onclick=checkB}
+ else{[].forEach.call(document.querySelectorAll('.opt'),function(b){b.onclick=function(){pick(b,ans)}})}
+}
+function drawB(){
+ var q=S.q,bs=document.getElementById('bs');bs.innerHTML='';
+ S.cnt.forEach(function(c,g){
+  var d=document.createElement('div');d.className='crate tap';
+  d.innerHTML='<small>'+fa(c)+'</small>'+new Array(c+1).join(q.e);
+  d.onclick=function(){if(S.done)return;S.cnt[g]=(c+1)%11;beep(500+c*40,.07);drawB()};
+  bs.appendChild(d);
+ });
+}
+function checkB(){
+ if(S.done)return;var q=S.q,good=S.cnt.every(function(c){return c===q.M});
+ verdict(good,document.getElementById('chk'));
+ document.getElementById('chk').style.display='none';
+}
+function pick(b,ans){
+ if(S.done)return;var v=b.getAttribute('data-v'),good=(typeof ans==='number'?+v:v)===ans;
+ [].forEach.call(document.querySelectorAll('.opt'),function(o){var ov=o.getAttribute('data-v');if((typeof ans==='number'?+ov:ov)===ans)o.classList.add('ok')});
+ if(!good)b.classList.add('no');
+ verdict(good);
+}
+function pick1(a){return a[R(0,a.length-1)]}
+function praise(){var f=esc(PL.f);return pick1([
+'آفرین '+f+' جان! دقیقاً همین بود. 🎉',
+'چه عالی! درست جواب دادی '+f+'. 🌟',
+'خیلی خوب فکر کردی '+f+' جان! 👏',
+'درسته! '+f+' جان، دستت درد نکنه. 🦊',
+'احسنت '+f+'! همین‌طور ادامه بده. 🚀'])}
+function comfort(){var f=esc(PL.f);return pick1([
+'اشکال نداره '+f+' جان، همه موقع یاد گرفتن اشتباه می‌کنند. بیا با هم ببینیم چطور حل می‌شود:',
+'نگران نباش '+f+'! این سؤال کمی دقت می‌خواست. با هم نگاهش کنیم:',
+'یه ذره اشتباه شد، ولی مهم نیست '+f+' جان. ببین این‌طوری حل می‌شود:'])}
+function explain(q){
+ var a=[];for(var j=0;j<q.G;j++)a.push(fa(q.M));
+ var sum=a.join(' + ')+' = '+fa(q.T),m=fa(q.G)+' × '+fa(q.M)+' = '+fa(q.T);
+ if(q.t==='count')return '✅ جواب درست: <b>'+fa(q.T)+'</b><br>اینجا '+fa(q.G)+' دسته داریم و توی هر دسته '+fa(q.M)+' تا هست. پس باید '+fa(q.M)+' را '+fa(q.G)+' بار جمع کنیم:<br>'+sum+'<br>این را کوتاه‌تر هم می‌شود نوشت: '+m;
+ if(q.t==='equation')return '✅ جواب درست: <b>'+fa(q.G)+' × '+fa(q.M)+'</b><br>به جمع نگاه کن: عدد '+fa(q.M)+' را '+fa(q.G)+' بار نوشته‌ایم. تعداد دفعات، تعداد دسته‌هاست ('+fa(q.G)+') و خود عدد، تعداد اعضای هر دسته ('+fa(q.M)+'). پس جمع تکراری را این‌طور می‌نویسیم: '+m;
+ if(q.t==='members')return '✅ جواب درست: <b>'+fa(q.M)+'</b><br>'+fa(q.T)+' تا را بین '+fa(q.G)+' دسته‌ی مساوی تقسیم کرده‌ایم. دنبال عددی می‌گردیم که '+fa(q.G)+' بار جمع شود و '+fa(q.T)+' بشود:<br>'+sum+'<br>پس هر دسته '+fa(q.M)+' عضو دارد.';
+ var bad=S.cnt.filter(function(c){return c!==q.M}).length;
+ return '✅ باید '+fa(q.G)+' سبد می‌ساختی و توی هر سبد دقیقاً '+fa(q.M)+' تا می‌گذاشتی.<br>تو این‌طور ساخته بودی: '+S.cnt.map(fa).join('، ')+(bad?' — '+fa(bad)+' سبد با خواسته‌ی سؤال فرق داشت.':'')+'<br>اگر همه‌ی سبدها '+fa(q.M)+' تایی باشند: '+sum+' که می‌شود '+m;
+}
+function applause(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();
+ var t0=ac.currentTime,len=2.2,buf=ac.createBuffer(1,Math.floor(ac.sampleRate*len),ac.sampleRate),d=buf.getChannelData(0),i;
+ for(i=0;i<d.length;i++)d[i]=Math.random()*2-1;
+ for(i=0;i<36;i++){var t=t0+Math.random()*len*.85,sr=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();
+  sr.buffer=buf;f.type='bandpass';f.frequency.value=1200+Math.random()*2200;f.Q.value=.9;
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.13*(1-i/36*.6),t+.005);g.gain.exponentialRampToValueAtTime(.001,t+.07+Math.random()*.05);
+  sr.connect(f);f.connect(g);g.connect(ac.destination);sr.start(t,Math.random(),.15)}
+}catch(e){}}
+function celebrate(){
+ var fx=document.createElement('div'),C=['#FF6B6B','#FFC93C','#2EC4B6','#6C8CFF','#FF9F1C','#C77DFF'],h='<div class="gl">',i;
+ fx.id='fx';
+ for(i=0;i<14;i++)h+='<i style="border-top-color:'+C[i%6]+'"></i>';h+='</div>';
+ for(i=0;i<9;i++)h+='<div class="bl" style="left:'+R(3,90)+'%;background:'+C[R(0,5)]+';--r:'+R(-25,25)+'deg;animation-duration:'+(3+Math.random()*2)+'s;animation-delay:'+(Math.random()*.9)+'s"></div>';
+ for(i=0;i<34;i++)h+='<div class="rs" style="left:'+R(0,98)+'%;background:'+C[R(0,5)]+';--r:'+R(300,900)+'deg;animation-duration:'+(2+Math.random()*2)+'s;animation-delay:'+(Math.random()*.8)+'s"></div>';
+ fx.innerHTML=h;document.body.appendChild(fx);setTimeout(function(){fx.remove()},5200);applause();
+}
+function verdict(good){
+ var q=S.q,fb=document.getElementById('fb'),a=[];S.done=true;S.sk=S.sk||{};var sk=S.sk[q.t]=S.sk[q.t]||[0,0];sk[1]++;if(good)sk[0]++;
+ for(var j=0;j<q.G;j++)a.push(fa(q.M));
+ var why=fa(q.G)+' دسته '+fa(q.M)+' تایی: '+a.join(' + ')+' = '+fa(q.T)+' ← '+fa(q.G)+' × '+fa(q.M)+' = '+fa(q.T);
+ if(good){
+  S.streak++;S.right++;var bonus=S.streak>=3?5:0;S.score+=10+bonus;S.bonus+=bonus;ok();celebrate();
+  fb.className='fb show g';fb.innerHTML=praise()+'<br>'+(bonus?fa(S.streak)+' جواب درست پشت سر هم! ۵ امتیاز هدیه گرفتی. 🔥<br>':'')+why;
+ }else{
+  S.streak=0;S.hearts--;no();
+  fb.className='fb show b';fb.innerHTML=comfort()+'<br>'+explain(q);
+ }
+ var nx=document.getElementById('nx');
+ nx.innerHTML='<button class="btn" id="nb">'+(S.i+1>=N||S.hearts<=0?'نتیجه':'سؤال بعدی')+'</button>';
+ document.getElementById('nb').onclick=function(){S.i++;next()};
+ document.querySelector('.top .pill').textContent='⭐ '+fa(S.score);
+}
+function end(){
+ var st=S.right>=9?3:S.right>=6?2:S.right>=3?1:0;
+ var rec={n:PL.f+' '+PL.l,s:S.score},L=[];try{L=JSON.parse(localStorage.getItem('dasteh-board')||'[]')}catch(e){}L.push(rec);L.sort(function(a,b){return b.s-a.s});L=L.slice(0,10);try{localStorage.setItem('dasteh-board',JSON.stringify(L))}catch(e){}
+ var dt='';try{dt=new Date().toLocaleDateString('fa-IR')}catch(e){}
+ var rp='<h2>📋 کارنامه</h2><p>'+esc(PL.f+' '+PL.l)+(dt?' | تاریخ: '+dt:'')+'</p><table>'+Object.keys(NM).map(function(k){var v=(S.sk||{})[k]||[0,0],r=v[1]?v[0]/v[1]:0;return '<tr><td>'+NM[k]+'</td><td>'+fa(v[0])+' از '+fa(v[1])+'</td><td>'+(!v[1]?'—':r>=.8?'عالی':r>=.5?'خوب':'نیاز به تمرین')+'</td></tr>'}).join('')+'</table>';
+ var board='<h2>🏆 جدول امتیازها</h2><table>'+L.map(function(x,i){return '<tr class="'+(x===rec?'me':'')+'"><td>'+fa(i+1)+'</td><td>'+esc(x.n)+'</td><td>'+fa(x.s)+'</td></tr>'}).join('')+'</table>';
+ var msg=st===3?'کارت عالی بود، تو استاد دسته‌ها شدی! 🏆':st===2?'خیلی خوب بود! فقط یه کم دیگر مانده تا استاد شوی.':st===1?'شروع خوبی بود! یک بار دیگر بازی کن تا بهتر شوی.':'اشکال ندارد، با کمی تمرین حتماً بهتر می‌شوی.';
+ app.innerHTML='<div class="card hero"><div class="mascot">'+(st>1?'🦊':'🐣')+'</div><h1 style="font-size:26px">'+esc(PL.f+' '+PL.l)+' عزیز،<br>'+msg+'</h1>'+
+ '<div class="stars">'+[0,1,2].map(function(i){return '<span class="'+(i<st?'on':'')+'" style="animation-delay:'+i*.25+'s">⭐</span>'}).join('')+'</div>'+
+ '<div class="tag">جمع امتیازها: '+fa(S.score)+'</div><p>پاسخ درست: '+fa(S.right)+' از '+fa(N)+' ← '+fa(S.right*10)+' امتیاز<br>پاداش پشت سر هم: '+fa(S.bonus)+' امتیاز</p>'+rp+board+
+ '<div class="row"><button class="btn" id="again">بازی دوباره</button><button class="btn alt" id="nextp">بازیکن بعدی</button></div></div>';
+ document.getElementById('again').onclick=start;document.getElementById('nextp').onclick=home;
+ if(st>0)celebrate();if(st>0)[523,659,784,1047].forEach(function(f,j){setTimeout(function(){beep(f,.2)},j*150)});
+}
+home();
+</script>
+</body>
+</html>
